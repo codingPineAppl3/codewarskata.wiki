@@ -8,9 +8,13 @@
 > * [Sum of digits / digits root (simple)](https://github.com/codingPineAppl3/codewarskata/blob/master/Java/6ku_SumOfDigits_DigitalRoot.java)
 > * [Sum of digits / digit root (extended)](https://github.com/codingPineAppl3/codewarskata/blob/master/Java/6kyu_SumOfDigits_DigitalRoot.java)
 # 5 Kata
+> * Work in progress
 # 4 Kata
 > * [Human readable duration format](https://github.com/codingPineAppl3/codewarskata/blob/master/Java/4kyu_HumanReadable_DurationFormat.java)
 > * [Next bigger number with the same digits](https://github.com/codingPineAppl3/codewarskata/blob/master/Java/4kyu_NextbiggerNumber_WithSameDigits.java)
 # 3 Kata
+> * Work in progress
 # 2 Kata
+> * Work in progress
 # 1 Kata
+> * Work in progress
