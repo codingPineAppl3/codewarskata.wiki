@@ -1,5 +1,5 @@
 # 8 Kata
->  * [Get the mean of an array](https://github.com/codingPineAppl3/codewarskata/blob/master/Java/8kyu_GetTheMean_ofAnArray.java)#
+>  * [Get the mean of an array](https://github.com/codingPineAppl3/codewarskata/blob/master/Java/8kyu_GetTheMean_ofAnArray.java)
 # 7 Kata
 > * [Coloured Triangles](https://github.com/codingPineAppl3/codewarskata/tree/master/Java)
 # 6 Kata
