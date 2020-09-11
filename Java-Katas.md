@@ -3,7 +3,7 @@
 # 7 Kata
 > * [Coloured Triangles](https://github.com/codingPineAppl3/codewarskata/tree/master/Java)
 # 6 Kata
-> * [Find the odd Int](https://github.com/codingPineAppl3/codewarskata/tree/master/Java)
+> * [Find the odd Int](https://github.com/codingPineAppl3/codewarskata/blob/master/Java/6kyu_FindTheOddInt.java)
 > * [Simple Prime Streaming](https://github.com/codingPineAppl3/codewarskata/blob/master/Java/6kyu_SimplePrimeStreaming.java)
 > * [Sum of digits / digits root (simple)](https://github.com/codingPineAppl3/codewarskata/blob/master/Java/6ku_SumOfDigits_DigitalRoot.java)
 > * [Sum of digits / digit root (extended)](https://github.com/codingPineAppl3/codewarskata/blob/master/Java/6kyu_SumOfDigits_DigitalRoot.java)
