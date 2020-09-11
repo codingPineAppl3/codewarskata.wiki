@@ -1,7 +1,7 @@
 # 8 Kata
 >  * [Get the mean of an array](https://github.com/codingPineAppl3/codewarskata/blob/master/Java/8kyu_GetTheMean_ofAnArray.java)
 # 7 Kata
-> * [Coloured Triangles](https://github.com/codingPineAppl3/codewarskata/tree/master/Java)
+> * [Coloured Triangles](https://github.com/codingPineAppl3/codewarskata/blob/master/Java/7kyu_ColouredTriangles.java)
 # 6 Kata
 > * [Find the odd Int](https://github.com/codingPineAppl3/codewarskata/blob/master/Java/6kyu_FindTheOddInt.java)
 > * [Simple Prime Streaming](https://github.com/codingPineAppl3/codewarskata/blob/master/Java/6kyu_SimplePrimeStreaming.java)
